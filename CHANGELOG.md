@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Becker (with its trademark notice)
@@ -59,6 +61,7 @@ the notes of the version's GitHub Release.
   even when /data is read late; a cover the box refuses to read (removed) does
   not make the box unreachable nor slow the other reads.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-becker/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-becker/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-becker/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-becker/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-becker/releases/tag/v0.1.1
