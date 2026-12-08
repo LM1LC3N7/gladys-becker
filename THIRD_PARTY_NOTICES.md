@@ -34,3 +34,5 @@ SOFTWARE.
 ```
 
 No code of it is copied as is; its Becker relay headers (`gw.b-tronic.net`) and cookie are deliberately not reproduced.
+
+Becker and its logo are trademarks of BECKER-Antriebe GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by BECKER-Antriebe GmbH.

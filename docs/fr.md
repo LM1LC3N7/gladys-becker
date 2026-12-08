@@ -155,3 +155,5 @@ marchent juste après.
   30 s, et les arrêts qu'il garde partent dès qu'il est lu. Rien n'y est écrit
   d'ici là : les arrêts ne sont donc pas gardés au redémarrage jusque-là.
 - Les journaux ne contiennent jamais une adresse saisie par erreur.
+
+Becker et son logo sont des marques de BECKER-Antriebe GmbH. Cette intégration est non officielle, sans lien avec BECKER-Antriebe GmbH ni approuvée par BECKER-Antriebe GmbH.

@@ -46,6 +46,7 @@ to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo clause on https://www.becker-antriebe.com/en/imprint/; logo from the site header https://www.becker-antriebe.com/fileadmin/_processed_/8/1/csm_Logo_Becker_Antriebe_RGB_1247d4d8dc.jpg (converted to PNG)
 - **Version 0.1.0 set by hand** (package.json, package-lock.json, manifest,
   `docker_image` tag) for the first milestone, as the lot asks; from now on the
   Release workflow bumps it.

@@ -39,3 +39,5 @@ See [CLAUDE.md](CLAUDE.md) for the architecture and the rules, and
 
 Apache-2.0 ([LICENSE](LICENSE)); the notice of the ported protocol is in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Becker and its logo are trademarks of BECKER-Antriebe GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by BECKER-Antriebe GmbH.

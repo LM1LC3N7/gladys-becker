@@ -137,3 +137,5 @@ cover or the sensor list that fails never stops the others. A restart (same box)
   the stops it keeps are sent as soon as it is read. Nothing is written to it
   meanwhile, so the stops are not kept across a restart until then.
 - The logs never hold an address you typed by mistake.
+
+Becker and its logo are trademarks of BECKER-Antriebe GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by BECKER-Antriebe GmbH.
